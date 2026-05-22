@@ -1,5 +1,7 @@
 pipecat-ai[elevenlabs,openai,silero,deepgram]
 fastapi
-uvicorn
+uvicorn[standard]
 python-dotenv
 loguru
+httpx
+aiofiles
